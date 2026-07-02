@@ -3,8 +3,47 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ballina | Inox Kosovo</title>
-  <meta name="description" content="Inox Kosovo — distributor i produkteve sanitare, nxehjes qëndrore dhe pllakave. Mbi 30 vjet eksperience. 4 pika shitjeje: Gjakovë, Prizren, Ferizaj.">
+  <title>Inox Kosovo — Ujësjellës, Nxemje Qëndrore & Pllaka | Gjakovë, Prizren, Ferizaj</title>
+  <meta name="description" content="Inox Kosovo (N.T.P. Inox) — distributor i produkteve sanitare, nxemjes qëndrore, ujësjellësit dhe pllakave në Kosovë. Mbi 30 vjet eksperiencë dhe 4 pika shitjeje: Gjakovë (2), Prizren dhe Ferizaj. Brende: Ariston, Vaillant, Bosch, Grohe, Geberit, Tesy, Tiemme.">
+  <meta name="keywords" content="Inox Kosovo, produkte sanitare Kosovë, nxemje qëndrore Kosovë, radiator Gjakovë, ujësjellës Kosovë, pllaka Gjakovë, pllaka Prizren, pllaka Ferizaj, kanalizim, hidrofor, pompa zhytëse, kolektor, gypa pex, banjo Kosovë, sanitari Gjakovë, Ariston Kosovë, Vaillant, Grohe, Geberit, Tesy">
+  <meta name="author" content="N.T.P. Inox">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="language" content="Albanian">
+
+  <!-- ── Canonical & locale ──
+       NOTE: base URL below is the live GitHub Pages URL. If you attach a custom
+       domain later, find/replace "https://gjakovaime.github.io/inox" across
+       index.html, robots.txt, sitemap.xml and llms.txt. -->
+  <link rel="canonical" href="https://inox-ks.com/">
+
+  <!-- ── Local / geo signals (helps Google's local pack in Kosovo) ── -->
+  <meta name="geo.region" content="XK">
+  <meta name="geo.placename" content="Gjakovë, Prizren, Ferizaj">
+  <meta name="geo.position" content="42.3803;20.4308">
+  <meta name="ICBM" content="42.3803, 20.4308">
+
+  <!-- ── Open Graph (Facebook / WhatsApp / LinkedIn previews) ── -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Inox Kosovo">
+  <meta property="og:title" content="Inox Kosovo — Ujësjellës, Nxemje Qëndrore & Pllaka">
+  <meta property="og:description" content="Distributor i produkteve sanitare, nxemjes qëndrore dhe pllakave në Kosovë. Mbi 30 vjet eksperiencë — 4 pika shitjeje: Gjakovë, Prizren, Ferizaj.">
+  <meta property="og:url" content="https://inox-ks.com/">
+  <meta property="og:image" content="https://inox-ks.com/images/2222-01.png">
+  <meta property="og:locale" content="sq_AL">
+
+  <!-- ── Twitter / X card ── -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Inox Kosovo — Ujësjellës, Nxemje Qëndrore & Pllaka">
+  <meta name="twitter:description" content="Distributor i produkteve sanitare, nxemjes qëndrore dhe pllakave në Kosovë. 4 pika shitjeje: Gjakovë, Prizren, Ferizaj.">
+  <meta name="twitter:image" content="https://inox-ks.com/images/2222-01.png">
+
+  <!-- ── Browser chrome & favicon ── -->
+  <meta name="theme-color" content="#1e2d3b">
+  <link rel="icon" type="image/png" href="images/inox%20logo%20white.png">
+  <link rel="apple-touch-icon" href="images/inox%20logo%20white.png">
+
+  <link rel="sitemap" type="application/xml" href="sitemap.xml">
+
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -629,6 +668,125 @@
       .stats-grid { grid-template-columns: 1fr 1fr; }
     }
   </style>
+
+  <!-- ═══ STRUCTURED DATA (Schema.org JSON-LD) ═══
+       Feeds Google's local pack + AI/LLM answer engines a machine-readable
+       profile of the business and all four branches.
+       TODO: add each store's real opening hours (openingHoursSpecification)
+       and, if you have them, precise street-level geo coordinates. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://inox-ks.com/#organization",
+        "name": "N.T.P. Inox",
+        "alternateName": "Inox Kosovo",
+        "url": "https://inox-ks.com/",
+        "logo": "https://inox-ks.com/images/inox%20logo%20white.png",
+        "image": "https://inox-ks.com/images/2222-01.png",
+        "description": "Distributor i produkteve sanitare, nxemjes qëndrore, ujësjellësit dhe pllakave në Kosovë, i themeluar në vitin 1990 në Gjakovë.",
+        "foundingDate": "1990",
+        "areaServed": {
+          "@type": "Country",
+          "name": "Kosovë"
+        },
+        "brand": ["Ariston", "Vaillant", "Bosch", "Grohe", "Geberit", "Tesy", "Tiemme", "Itap", "Metalac"],
+        "department": [
+          { "@id": "https://inox-ks.com/#store-gjakova-nxemje" },
+          { "@id": "https://inox-ks.com/#store-gjakova-pllaka" },
+          { "@id": "https://inox-ks.com/#store-prizren" },
+          { "@id": "https://inox-ks.com/#store-ferizaj" }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://inox-ks.com/#website",
+        "url": "https://inox-ks.com/",
+        "name": "Inox Kosovo",
+        "inLanguage": "sq",
+        "publisher": { "@id": "https://inox-ks.com/#organization" }
+      },
+      {
+        "@type": "HardwareStore",
+        "@id": "https://inox-ks.com/#store-gjakova-nxemje",
+        "name": "Inox — Nxemje, Kanalizim & Ujësjellës (Gjakovë)",
+        "parentOrganization": { "@id": "https://inox-ks.com/#organization" },
+        "url": "https://inox-ks.com/",
+        "image": "https://inox-ks.com/images/2222-01.png",
+        "telephone": "+38344332377",
+        "priceRange": "€€",
+        "currenciesAccepted": "EUR",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rruga Tirana Pa Nr.",
+          "addressLocality": "Gjakovë",
+          "postalCode": "50000",
+          "addressCountry": "XK"
+        },
+        "geo": { "@type": "GeoCoordinates", "latitude": 42.3803, "longitude": 20.4308 }
+      },
+      {
+        "@type": "Store",
+        "@id": "https://inox-ks.com/#store-gjakova-pllaka",
+        "name": "Inox — Salloni i Pllakave (Gjakovë)",
+        "parentOrganization": { "@id": "https://inox-ks.com/#organization" },
+        "url": "https://inox-ks.com/",
+        "image": "https://inox-ks.com/images/SASA-01.png",
+        "telephone": "+38349337054",
+        "priceRange": "€€",
+        "currenciesAccepted": "EUR",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rruga Skënderbeu (ish poligoni)",
+          "addressLocality": "Gjakovë",
+          "postalCode": "50000",
+          "addressCountry": "XK"
+        },
+        "geo": { "@type": "GeoCoordinates", "latitude": 42.3803, "longitude": 20.4308 }
+      },
+      {
+        "@type": "HardwareStore",
+        "@id": "https://inox-ks.com/#store-prizren",
+        "name": "Inox — Nxemje dhe Ujësjellës (Prizren)",
+        "parentOrganization": { "@id": "https://inox-ks.com/#organization" },
+        "url": "https://inox-ks.com/",
+        "image": "https://inox-ks.com/images/2222-01.png",
+        "telephone": "+38349329838",
+        "priceRange": "€€",
+        "currenciesAccepted": "EUR",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Lagjia Arbana",
+          "addressLocality": "Prizren",
+          "postalCode": "20000",
+          "addressCountry": "XK"
+        },
+        "geo": { "@type": "GeoCoordinates", "latitude": 42.2139, "longitude": 20.7397 }
+      },
+      {
+        "@type": "HardwareStore",
+        "@id": "https://inox-ks.com/#store-ferizaj",
+        "name": "Inox — Nxemje dhe Ujësjellës (Ferizaj)",
+        "parentOrganization": { "@id": "https://inox-ks.com/#organization" },
+        "url": "https://inox-ks.com/",
+        "image": "https://inox-ks.com/images/2222-01.png",
+        "telephone": "+38344167562",
+        "priceRange": "€€",
+        "currenciesAccepted": "EUR",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rruga Skënderbeu (ish poligoni)",
+          "addressLocality": "Ferizaj",
+          "postalCode": "70000",
+          "addressCountry": "XK"
+        },
+        "geo": { "@type": "GeoCoordinates", "latitude": 42.3703, "longitude": 21.1553 }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 
